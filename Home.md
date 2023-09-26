@@ -1,6 +1,7 @@
 # Unity Cross Platform Gomoku
 
 > Unity로 Cross Platform 오목게임을 개발.
+
 > 유저 1:1 대결 and 인공지능 대결.
 
 ### 프로젝트 파트 분배
