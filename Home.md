@@ -1,8 +1,4 @@
-# Unity Cross Platform 
-
-## 프로젝트 개요
-
-### 간단한 게임 설명
+# Unity Cross Platform Gomoku
 
 > Unity로 Cross Platform 오목게임을 개발. 유저 1:1 대결 and 인공지능 대결.
 
@@ -17,9 +13,9 @@
 
 ### 게임 규칙
 
-게임 규칙은 _**Renju**_룰을 따른다.
+게임 규칙은 **Renju**룰을 따른다.
 
-_**Renju**_룰은 아래와 같다.
+**Renju**룰은 아래와 같다.
 
 1. 흑은 삼삼, 사사, 장목(육목, 칠목 등) 금지
 
@@ -39,16 +35,55 @@ _**Renju**_룰은 아래와 같다.
 
 ## 프로젝트 기획 및 개발 계획
 
-
 ### 프로젝트 기획
 
-**Game Client 기획**
+#### Game Client
 
-**Back_End 기획**
+#### Back_End
 
-**Front-End(Web)**
+#### Front-End(Web)
 
-**Machine Learning**
+#### Machine Learning
 
 * 오목 AI 개발에 적합한 강화학습 모델 선정
 * 오목 AI 개발을 위한 환경 세팅
+
+### 개발 계획
+
+#### Game Client
+
+#### Back_End
+
+#### Front-End(Web)
+
+#### Machine Learning
+
+* 강화학습 모델 구현
+
+* 서버에서 플레이 데이터가 들어오면, 학습 모델로 예측한 최적의 수를 백엔드를 통해 Game Client 전송
+
+### 테스트
+
+#### Game Client
+
+#### Back_End
+
+#### Front-End(Web)
+
+#### Machine Learning
+
+* 학습 로그를 분석하여 레이어 및 환경변수 최적화
+
+* 에피소드 수 조절(오버피팅&언더피팅 방지, 최적화의 연장선)
+
+* 일정 에피소드 수 마다 학습모델 저장(게임 AI 난이도 설정)
+
+* 실제 게임 플레이로 게임 난이도 테스트
+
+***
+
+## 게임 구조 설명
+
+### 1. Socket io ~~~
+세부 설명
+
